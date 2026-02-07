@@ -6,10 +6,10 @@
 # =============================================
 
 # Token Bot Telegram 
-TELEGRAM_BOT_TOKEN = "8582174127:AAEdlUHdQKCUyRCmnbzdSY_HBrloXAyjtuc"
+TELEGRAM_BOT_TOKEN = "API TELEGRAM"
 
 # API Key Groq (dari console.groq.com)
-GROQ_API_KEY = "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"
+GROQ_API_KEY = "API GROQ"
 
 # =============================================
 # KONFIGURASI MODEL AI
@@ -59,3 +59,4 @@ HISTORY_FILE = "chat_history.json"
 
 # Maksimum pesan yang disimpan per user (untuk menghemat token)
 MAX_HISTORY_LENGTH = 20
+
