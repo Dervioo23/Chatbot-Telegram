@@ -1,0 +1,5 @@
+# Requirements untuk Bot Asisten Dosen
+# Install dengan: pip install -r requirements.txt
+
+python-telegram-bot>=20.0
+groq>=0.4.0
